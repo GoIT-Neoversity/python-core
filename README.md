@@ -1,5 +1,5 @@
 # Lessons
-Study materials
+Practice materials
 
 ## [goit-pycore-hw-03](goit-pycore-hw-03) Python Functions
 
